@@ -75,3 +75,7 @@ DerivedDataCache/*
 
 # Config MCP locale (propre à chaque poste)
 .mcp.json
+.claude/
+CLAUDE.md
+
+
