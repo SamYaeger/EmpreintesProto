@@ -73,5 +73,14 @@ Plugins/**/Intermediate/*
 # Cache files for the editor to use
 DerivedDataCache/*
 
+<<<<<<< HEAD
 # Config MCP locale (propre à chaque poste)
 .mcp.json
+.claude/
+CLAUDE.md
+
+
+=======
+.mcp.json
+.claude/
+CLAUDE.md
